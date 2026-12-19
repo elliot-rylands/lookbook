@@ -1,3 +1,9 @@
+<img src=".github/preview.gif" width="100%" alt="Lookbook: an open archive of interface studies">
+
+**An open archive of interface studies.** Small, isolated experiments you can open, preview and copy from. Quiet chrome, no design system ceremony.
+
+---
+
 # Lookbook
 
 A public interface archive — studies you can open, preview, and copy from. Quiet chrome, isolated experiments. Not a design system, not Storybook.
